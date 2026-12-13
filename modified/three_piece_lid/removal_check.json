@@ -1,0 +1,75 @@
+{
+  "method": "Discrete vertical translation checks; remove joint and original middle-panel fasteners first",
+  "obstacles": [
+    "base",
+    "front end",
+    "rear end"
+  ],
+  "samples": [
+    {
+      "dz_mm": 0,
+      "intersection_volumes_mm3": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dz_mm": 0.5,
+      "intersection_volumes_mm3": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dz_mm": 2,
+      "intersection_volumes_mm3": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dz_mm": 5,
+      "intersection_volumes_mm3": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dz_mm": 10,
+      "intersection_volumes_mm3": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dz_mm": 20,
+      "intersection_volumes_mm3": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dz_mm": 40,
+      "intersection_volumes_mm3": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dz_mm": 65,
+      "intersection_volumes_mm3": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "continuous_sweep_proven": false
+}

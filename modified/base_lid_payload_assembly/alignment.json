@@ -1,0 +1,22 @@
+{
+  "sources": [
+    "modified/main_base_extra_holes/main_base_extra_holes.step",
+    "modified/merged_lid_payload_holes/merged_lid.step"
+  ],
+  "translation_mm": [
+    0,
+    0,
+    0
+  ],
+  "rotation_degrees": [
+    0,
+    0,
+    0
+  ],
+  "reference": "Original base_lids_handle.step assembly frame",
+  "output_valid": true,
+  "output_solid_count": 2,
+  "fused": false,
+  "interference_check_performed": false,
+  "physical_fit_tested": false
+}

@@ -1,0 +1,119 @@
+{
+  "revision": "three-piece lid with three extra middle/base bosses",
+  "source": "modified/three_piece_lid_raised_handles",
+  "new_boss_centers_xy_mm": [
+    [
+      10,
+      140
+    ],
+    [
+      164,
+      75.825
+    ],
+    [
+      164,
+      140
+    ]
+  ],
+  "existing_top_boss_xy_mm": [
+    10,
+    75.825
+  ],
+  "middle_top_attachments_total": 4,
+  "middle_side_attachments_total": 1,
+  "seam_screws_retained": 8,
+  "base_boss_top_z_mm": 120,
+  "receiver_diameter_mm": 5.7,
+  "receiver_cylindrical_z_mm": [
+    111.8,
+    119.5
+  ],
+  "pilot_diameter_mm": 4.5,
+  "lid_clearance_diameter_mm": 4.5,
+  "lid_entry_chamfers_mm": 0.5,
+  "right_post_wall_x_mm": [
+    169,
+    174
+  ],
+  "right_post_bottom_z_mm": 79.5,
+  "right_post_width_y_mm": 20,
+  "lid_skirt_side_clearance_mm": 0.25,
+  "new_receiver_hardware": "Matches original geometry; insert/thread specification and screw lengths unconfirmed",
+  "checks": {
+    "source_base_material_removed_mm3": 0,
+    "left_wall_openings_filled_mm3": 0,
+    "right_lower_wall_openings_filled_mm3": 0,
+    "base_middle_intersection_mm3": 0,
+    "base_front_handle_end_intersection_mm3": 0,
+    "middle_front_handle_end_intersection_mm3": 0,
+    "base_rear_handle_end_intersection_mm3": 0,
+    "middle_rear_handle_end_intersection_mm3": 0,
+    "base_handle_front_intersection_mm3": 0,
+    "middle_handle_front_intersection_mm3": 0,
+    "base_handle_rear_intersection_mm3": 0,
+    "middle_handle_rear_intersection_mm3": 0,
+    "new_boss_1_original_middle_intersection_mm3": 0,
+    "new_boss_2_original_middle_intersection_mm3": 3993.7427303870295,
+    "new_boss_3_original_middle_intersection_mm3": 3993.742392147797,
+    "sampled_vertical_removal_mm": [
+      0.5,
+      2,
+      5,
+      10,
+      20,
+      40,
+      65
+    ]
+  },
+  "exports": [
+    {
+      "name": "main_base",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -1.232595164407831e-31,
+          -2.8421709430404007e-13,
+          -7.0
+        ],
+        [
+          174.0,
+          200.0,
+          120.00000762939453
+        ]
+      ]
+    },
+    {
+      "name": "middle_sensor_panel",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          0.0,
+          40.20000076293945,
+          66.31240844726562
+        ],
+        [
+          174.0,
+          159.8000030517578,
+          125.0
+        ]
+      ]
+    }
+  ],
+  "assembly_solids": 6,
+  "load_tested": false,
+  "electronics_clearance_verified": false,
+  "sensor_holes_unchanged": true,
+  "left_new_boss_bottom_z_mm": 110,
+  "right_pilot_z_mm": [
+    102.75,
+    111.8
+  ],
+  "left_new_pilot_z_mm": [
+    110,
+    111.8
+  ]
+}

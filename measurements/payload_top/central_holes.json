@@ -1,0 +1,307 @@
+{
+  "source": "Payload_top.stl",
+  "identical_copy": "Payload_top 2.stl",
+  "sha256": "1074e265ec7fe071e3bf34be8b224058d56787a8baa9ed8ec61e9c315a8d5f33",
+  "units": "assumed millimeters; STL has no unit metadata",
+  "reference": "Bounding-box center in XY, not area or mass centroid. Top view looks down from +Z; +X right, +Y up.",
+  "plate_dimensions": [
+    139.00000000000003,
+    142.0,
+    6.0000000000000036
+  ],
+  "plate_xy_center": [
+    69.49999999999999,
+    71.0
+  ],
+  "holes": [
+    {
+      "hole": "A",
+      "x": 69.5,
+      "y": 89.5,
+      "dx_from_plate_center": 1.4210854715202004e-14,
+      "dy_from_plate_center": 18.5,
+      "distance_from_plate_center": 18.5,
+      "through_diameter": 6.25,
+      "counterbore_diameter": null,
+      "counterbore_depth": null,
+      "circle_fit_checks": [
+        {
+          "z": 0,
+          "radius": 3.1250003600886096,
+          "center": [
+            69.5,
+            89.5
+          ],
+          "max_radial_residual": 4.568281809724795e-06
+        },
+        {
+          "z": 6,
+          "radius": 3.1250003600886096,
+          "center": [
+            69.5,
+            89.5
+          ],
+          "max_radial_residual": 4.568281809724795e-06
+        }
+      ]
+    },
+    {
+      "hole": "B",
+      "x": 59.5,
+      "y": 69.5,
+      "dx_from_plate_center": -9.999999999999986,
+      "dy_from_plate_center": -1.5,
+      "distance_from_plate_center": 10.111874208078328,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "circle_fit_checks": [
+        {
+          "z": 0,
+          "radius": 0.9999998917614625,
+          "center": [
+            59.5,
+            69.5
+          ],
+          "max_radial_residual": 3.6791665074531466e-06
+        },
+        {
+          "z": 4,
+          "radius": 0.9999998917614628,
+          "center": [
+            59.5,
+            69.5
+          ],
+          "max_radial_residual": 3.679166507675191e-06
+        },
+        {
+          "z": 4,
+          "radius": 2.000000251593474,
+          "center": [
+            59.5,
+            69.5
+          ],
+          "max_radial_residual": 3.415387576310991e-06
+        },
+        {
+          "z": 6,
+          "radius": 2.0000002515934745,
+          "center": [
+            59.5,
+            69.5
+          ],
+          "max_radial_residual": 3.4153875758669017e-06
+        }
+      ]
+    },
+    {
+      "hole": "C",
+      "x": 79.5,
+      "y": 69.5,
+      "dx_from_plate_center": 10.000000000000014,
+      "dy_from_plate_center": -1.5,
+      "distance_from_plate_center": 10.111874208078357,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "circle_fit_checks": [
+        {
+          "z": 0,
+          "radius": 0.9999998972967347,
+          "center": [
+            79.5,
+            69.5
+          ],
+          "max_radial_residual": 4.851884145673502e-06
+        },
+        {
+          "z": 4,
+          "radius": 0.9999998972967346,
+          "center": [
+            79.5,
+            69.5
+          ],
+          "max_radial_residual": 4.851884145784524e-06
+        },
+        {
+          "z": 4,
+          "radius": 2.0000004486881604,
+          "center": [
+            79.5,
+            69.5
+          ],
+          "max_radial_residual": 4.706088322370405e-06
+        },
+        {
+          "z": 6,
+          "radius": 2.000000448688161,
+          "center": [
+            79.5,
+            69.5
+          ],
+          "max_radial_residual": 4.7060883228144945e-06
+        }
+      ]
+    },
+    {
+      "hole": "D",
+      "x": 59.5,
+      "y": 49.5,
+      "dx_from_plate_center": -9.999999999999986,
+      "dy_from_plate_center": -21.5,
+      "distance_from_plate_center": 23.711811402758748,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "circle_fit_checks": [
+        {
+          "z": 0,
+          "radius": 1.00000022434408,
+          "center": [
+            59.5,
+            49.5
+          ],
+          "max_radial_residual": 2.353044160963158e-06
+        },
+        {
+          "z": 4,
+          "radius": 1.00000022434408,
+          "center": [
+            59.5,
+            49.5
+          ],
+          "max_radial_residual": 2.353044160963158e-06
+        },
+        {
+          "z": 4,
+          "radius": 1.9999999900478755,
+          "center": [
+            59.5,
+            49.5
+          ],
+          "max_radial_residual": 1.8774612751126796e-06
+        },
+        {
+          "z": 6,
+          "radius": 1.9999999900478758,
+          "center": [
+            59.5,
+            49.5
+          ],
+          "max_radial_residual": 1.8774612753347242e-06
+        }
+      ]
+    },
+    {
+      "hole": "E",
+      "x": 79.5,
+      "y": 49.5,
+      "dx_from_plate_center": 10.000000000000014,
+      "dy_from_plate_center": -21.5,
+      "distance_from_plate_center": 23.71181140275876,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "circle_fit_checks": [
+        {
+          "z": 0,
+          "radius": 1.0000002298793504,
+          "center": [
+            79.5,
+            49.5
+          ],
+          "max_radial_residual": 2.7087648022394717e-06
+        },
+        {
+          "z": 4,
+          "radius": 1.00000022987935,
+          "center": [
+            79.5,
+            49.5
+          ],
+          "max_radial_residual": 2.7087648017953825e-06
+        },
+        {
+          "z": 4,
+          "radius": 2.000000187142587,
+          "center": [
+            79.5,
+            49.5
+          ],
+          "max_radial_residual": 3.3797796752388365e-06
+        },
+        {
+          "z": 6,
+          "radius": 2.0000001871425868,
+          "center": [
+            79.5,
+            49.5
+          ],
+          "max_radial_residual": 3.3797796756829257e-06
+        }
+      ]
+    }
+  ],
+  "pairwise_center_distances": [
+    {
+      "holes": "A-B",
+      "abs_dx": 10.0,
+      "abs_dy": 20.0,
+      "center_distance": 22.360679774997898
+    },
+    {
+      "holes": "A-C",
+      "abs_dx": 10.0,
+      "abs_dy": 20.0,
+      "center_distance": 22.360679774997898
+    },
+    {
+      "holes": "A-D",
+      "abs_dx": 10.0,
+      "abs_dy": 40.0,
+      "center_distance": 41.23105625617661
+    },
+    {
+      "holes": "A-E",
+      "abs_dx": 10.0,
+      "abs_dy": 40.0,
+      "center_distance": 41.23105625617661
+    },
+    {
+      "holes": "B-C",
+      "abs_dx": 20.0,
+      "abs_dy": 0.0,
+      "center_distance": 20.0
+    },
+    {
+      "holes": "B-D",
+      "abs_dx": 0.0,
+      "abs_dy": 20.0,
+      "center_distance": 20.0
+    },
+    {
+      "holes": "B-E",
+      "abs_dx": 20.0,
+      "abs_dy": 20.0,
+      "center_distance": 28.284271247461902
+    },
+    {
+      "holes": "C-D",
+      "abs_dx": 20.0,
+      "abs_dy": 20.0,
+      "center_distance": 28.284271247461902
+    },
+    {
+      "holes": "C-E",
+      "abs_dx": 0.0,
+      "abs_dy": 20.0,
+      "center_distance": 20.0
+    },
+    {
+      "holes": "D-E",
+      "abs_dx": 20.0,
+      "abs_dy": 0.0,
+      "center_distance": 20.0
+    }
+  ]
+}

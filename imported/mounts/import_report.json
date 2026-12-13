@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Mid mount",
+    "file": "imported/mounts/mid_mount.stl",
+    "sha256": "efe0cf2a2baf4b6ef54692f26df600abfe3daa3f2c16ae9f8f585b39750281df",
+    "triangles": 35176,
+    "bounds": [
+      [
+        47.927528381347656,
+        -19.449840545654297,
+        -100.8030014038086
+      ],
+      [
+        97.92752838134766,
+        10.427160263061523,
+        6.597234477462299e-12
+      ]
+    ],
+    "dimensions": [
+      50.0,
+      29.87700080871582,
+      100.80300140381519
+    ],
+    "units": "STL units unspecified; viewer assumes millimeters"
+  },
+  {
+    "name": "LiDAR mount base",
+    "file": "imported/mounts/LIDAR_Mount_Base.stl",
+    "sha256": "ac05f5bf161a8df7b97f17e5c0b5d220d08528ea118ce4ff8f5d6d408c99f6e0",
+    "triangles": 17898,
+    "bounds": [
+      [
+        -74.33018493652344,
+        -74.32982635498047,
+        1.3763999938964844
+      ],
+      [
+        74.33008575439453,
+        74.33000183105469,
+        71.37640380859375
+      ]
+    ],
+    "dimensions": [
+      148.66027069091797,
+      148.65982818603516,
+      70.00000381469727
+    ],
+    "units": "STL units unspecified; viewer assumes millimeters"
+  }
+]

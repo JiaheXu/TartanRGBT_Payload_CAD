@@ -1,0 +1,383 @@
+{
+  "revision": "three-piece prototype 1",
+  "source_lid": "modified/merged_lid_payload_holes_rotated90/merged_lid.step",
+  "base": "modified/main_base_extra_holes/main_base_extra_holes.step",
+  "base_modified": false,
+  "payload_design_target_kg": [
+    0.5,
+    1
+  ],
+  "load_tested": false,
+  "fea_performed": false,
+  "split_planes_y": [
+    40,
+    160
+  ],
+  "seam_gap_mm": 0.4,
+  "middle_y_bounds": [
+    40.2,
+    159.8
+  ],
+  "joint_underlap_end_y": [
+    53,
+    147
+  ],
+  "underlap_top_z": 120,
+  "underlap_bottom_z": 113.5,
+  "vertical_assembly_gap_mm": 0,
+  "underlap_contact": "Direct bearing against panel underside at Z=120; no clamping gap",
+  "joint_bolts_xy": [
+    [
+      32,
+      46.5
+    ],
+    [
+      67,
+      46.5
+    ],
+    [
+      107,
+      46.5
+    ],
+    [
+      142,
+      46.5
+    ],
+    [
+      32,
+      153.5
+    ],
+    [
+      67,
+      153.5
+    ],
+    [
+      107,
+      153.5
+    ],
+    [
+      142,
+      153.5
+    ]
+  ],
+  "joint_hole_diameter": 4.5,
+  "joint_counterbore_diameter": 8.4,
+  "joint_counterbore_depth": 2.4,
+  "nut_slot_width": 7.4,
+  "nut_slot_height": 3.6,
+  "nut_slot_z": [
+    114.2,
+    117.8
+  ],
+  "ribs": {
+    "x_range": [
+      17,
+      157
+    ],
+    "y_centers": [
+      70,
+      130
+    ],
+    "width": 4,
+    "height_below_roof": 6
+  },
+  "handles_y": [
+    10,
+    190
+  ],
+  "handle_holes_xy": [
+    [
+      15.5,
+      10
+    ],
+    [
+      158.5,
+      10
+    ],
+    [
+      15.5,
+      190
+    ],
+    [
+      158.5,
+      190
+    ]
+  ],
+  "handle_hole_diameter": 5.5,
+  "seven_sensor_holes": [
+    {
+      "hole": "A",
+      "x": 87.0,
+      "y": 99.99999999999999,
+      "through_diameter": 6.25,
+      "counterbore_diameter": null,
+      "counterbore_depth": null,
+      "source_xy": [
+        69.5,
+        89.5
+      ],
+      "offset_from_lid_center": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "hole": "B",
+      "x": 107.0,
+      "y": 89.99999999999999,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "source_xy": [
+        59.5,
+        69.5
+      ],
+      "offset_from_lid_center": [
+        20.0,
+        -10.0
+      ]
+    },
+    {
+      "hole": "C",
+      "x": 107.0,
+      "y": 109.99999999999999,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "source_xy": [
+        79.5,
+        69.5
+      ],
+      "offset_from_lid_center": [
+        20.0,
+        10.0
+      ]
+    },
+    {
+      "hole": "D",
+      "x": 127.0,
+      "y": 89.99999999999999,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "source_xy": [
+        59.5,
+        49.5
+      ],
+      "offset_from_lid_center": [
+        40.0,
+        -10.0
+      ]
+    },
+    {
+      "hole": "E",
+      "x": 127.0,
+      "y": 109.99999999999999,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "source_xy": [
+        79.5,
+        49.5
+      ],
+      "offset_from_lid_center": [
+        40.0,
+        10.0
+      ]
+    },
+    {
+      "hole": "F",
+      "x": 87.0,
+      "y": 55.499999999999986,
+      "through_diameter": 4,
+      "counterbore_diameter": null,
+      "counterbore_depth": null,
+      "source_xy": [
+        25.0,
+        89.5
+      ],
+      "offset_from_lid_center": [
+        0.0,
+        -44.5
+      ]
+    },
+    {
+      "hole": "G",
+      "x": 87.0,
+      "y": 144.5,
+      "through_diameter": 4,
+      "counterbore_diameter": null,
+      "counterbore_depth": null,
+      "source_xy": [
+        114.0,
+        89.5
+      ],
+      "offset_from_lid_center": [
+        0.0,
+        44.500000000000014
+      ]
+    }
+  ],
+  "added_feature_base_clearances": [
+    {
+      "feature": "front flange",
+      "base_intersection_mm3": 0
+    },
+    {
+      "feature": "rear flange",
+      "base_intersection_mm3": 0
+    },
+    {
+      "feature": "rib 70",
+      "base_intersection_mm3": 0
+    },
+    {
+      "feature": "rib 130",
+      "base_intersection_mm3": 0
+    }
+  ],
+  "lid_pair_intersections": [
+    {
+      "pair": [
+        "front",
+        "middle"
+      ],
+      "intersection_mm3": 0
+    },
+    {
+      "pair": [
+        "middle",
+        "rear"
+      ],
+      "intersection_mm3": 0
+    },
+    {
+      "pair": [
+        "front",
+        "rear"
+      ],
+      "intersection_mm3": 0
+    }
+  ],
+  "new_fastener_envelopes_clear_base": true,
+  "exports": [
+    {
+      "name": "front_handle_end",
+      "bounds": [
+        [
+          0.0,
+          -56.61796569824219,
+          6.312408924102783
+        ],
+        [
+          174.0,
+          53.0,
+          125.0
+        ]
+      ],
+      "dimensions": [
+        174.0,
+        109.61796569824219,
+        118.68759107589722
+      ],
+      "watertight": true,
+      "solid_count": 1,
+      "step_roundtrip_valid": true
+    },
+    {
+      "name": "middle_sensor_panel",
+      "bounds": [
+        [
+          0.0,
+          40.20000076293945,
+          66.31240844726562
+        ],
+        [
+          174.0,
+          159.8000030517578,
+          125.0
+        ]
+      ],
+      "dimensions": [
+        174.0,
+        119.60000228881836,
+        58.687591552734375
+      ],
+      "watertight": true,
+      "solid_count": 1,
+      "step_roundtrip_valid": true
+    },
+    {
+      "name": "rear_handle_end",
+      "bounds": [
+        [
+          0.0,
+          147.0,
+          10.199999809265137
+        ],
+        [
+          174.0,
+          256.61798095703125,
+          125.0
+        ]
+      ],
+      "dimensions": [
+        174.0,
+        109.61798095703125,
+        114.80000019073486
+      ],
+      "watertight": true,
+      "solid_count": 1,
+      "step_roundtrip_valid": true
+    },
+    {
+      "name": "handle_front",
+      "bounds": [
+        [
+          3.0,
+          0.0,
+          125.0
+        ],
+        [
+          171.0,
+          20.0,
+          165.0
+        ]
+      ],
+      "dimensions": [
+        168.0,
+        20.0,
+        40.0
+      ],
+      "watertight": true,
+      "solid_count": 1,
+      "step_roundtrip_valid": true
+    },
+    {
+      "name": "handle_rear",
+      "bounds": [
+        [
+          3.0,
+          180.0,
+          125.0
+        ],
+        [
+          171.0,
+          200.0,
+          165.0
+        ]
+      ],
+      "dimensions": [
+        168.0,
+        20.0,
+        40.0
+      ],
+      "watertight": true,
+      "solid_count": 1,
+      "step_roundtrip_valid": true
+    }
+  ],
+  "assembly_solid_count": 6,
+  "internal_electronics_clearance_verified": false,
+  "original_lid_base_fit_changed": false
+}

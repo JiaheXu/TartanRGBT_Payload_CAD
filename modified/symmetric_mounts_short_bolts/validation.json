@@ -1,0 +1,234 @@
+{
+  "revision": "symmetric lid mounts and short-bolt handles",
+  "source": "modified/flat_middle_lid",
+  "removed_spare_lid_holes_xy_mm": [
+    [
+      15.5,
+      100
+    ],
+    [
+      15.5,
+      120
+    ],
+    [
+      158.5,
+      100
+    ],
+    [
+      158.5,
+      120
+    ]
+  ],
+  "removed_base_protrusion_bounds_mm": [
+    145.48270100646002,
+    84.982701106468,
+    86.46534592404166,
+    169.00000010000002,
+    129.75,
+    120.00000010000001
+  ],
+  "obsolete_base_side_screw_filled": {
+    "axis": "X",
+    "y": 108,
+    "z": 94
+  },
+  "mount_centers_xy_mm": [
+    [
+      10,
+      75.825
+    ],
+    [
+      10,
+      124.175
+    ],
+    [
+      164,
+      75.825
+    ],
+    [
+      164,
+      124.175
+    ]
+  ],
+  "symmetry_center_xy_mm": [
+    87,
+    100
+  ],
+  "seam_centers_xy_mm": [
+    [
+      32,
+      46.5
+    ],
+    [
+      32,
+      153.5
+    ],
+    [
+      67,
+      46.5
+    ],
+    [
+      67,
+      153.5
+    ],
+    [
+      107,
+      46.5
+    ],
+    [
+      107,
+      153.5
+    ],
+    [
+      142,
+      46.5
+    ],
+    [
+      142,
+      153.5
+    ]
+  ],
+  "fixing_pattern_symmetric_about_both_axes": true,
+  "sensor_holes_unchanged": true,
+  "middle_thickness_mm": 5,
+  "middle_hole_count": 19,
+  "handle_hole_diameter_mm": 5.5,
+  "handle_hole_positions_unchanged": true,
+  "handle_height_mm": 90,
+  "nut_pocket_across_flats_mm": 8.4,
+  "nut_pocket_z_mm": [
+    130.2,
+    134.6
+  ],
+  "nominal_nut_dimensions_mm": {
+    "across_flats": 8,
+    "height": 4
+  },
+  "plastic_below_nut_mm": 5.2,
+  "screw_direction": "upward from underside of handle-end lid",
+  "screw_size": "M5",
+  "designed_screw_lengths_mm": [
+    20,
+    25
+  ],
+  "washer_thickness_mm": 1,
+  "maximum_washer_diameter_mm": 10,
+  "minimum_tip_above_nut_top_mm_at_length20": 4.4,
+  "handle_nut_centers_xy_mm": [
+    [
+      15.5,
+      10
+    ],
+    [
+      158.5,
+      10
+    ],
+    [
+      15.5,
+      190
+    ],
+    [
+      158.5,
+      190
+    ]
+  ],
+  "checks": {
+    "main_base/middle_sensor_panel_overlap_mm3": 0,
+    "main_base/front_handle_end_overlap_mm3": 0,
+    "main_base/rear_handle_end_overlap_mm3": 0,
+    "main_base/handle_front_overlap_mm3": 0,
+    "main_base/handle_rear_overlap_mm3": 0,
+    "middle_sensor_panel/front_handle_end_overlap_mm3": 0,
+    "middle_sensor_panel/rear_handle_end_overlap_mm3": 0,
+    "middle_sensor_panel/handle_front_overlap_mm3": 0,
+    "middle_sensor_panel/handle_rear_overlap_mm3": 0,
+    "front_handle_end/rear_handle_end_overlap_mm3": 0,
+    "front_handle_end/handle_front_overlap_mm3": 0,
+    "front_handle_end/handle_rear_overlap_mm3": 0,
+    "rear_handle_end/handle_front_overlap_mm3": 0,
+    "rear_handle_end/handle_rear_overlap_mm3": 0,
+    "handle_front/handle_rear_overlap_mm3": 0
+  },
+  "middle_removal_samples_mm": [
+    0.5,
+    5,
+    20,
+    65
+  ],
+  "exports": [
+    {
+      "name": "main_base",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -1.232595164407831e-31,
+          -2.8421709430404007e-13,
+          -7.0
+        ],
+        [
+          174.0,
+          200.0,
+          120.00000762939453
+        ]
+      ]
+    },
+    {
+      "name": "middle_sensor_panel",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          0.0,
+          40.20000076293945,
+          120.0
+        ],
+        [
+          174.0,
+          159.8000030517578,
+          125.0
+        ]
+      ]
+    },
+    {
+      "name": "handle_front",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          3.0,
+          -1.4210854715202004e-14,
+          125.0
+        ],
+        [
+          171.0,
+          20.0,
+          215.0
+        ]
+      ]
+    },
+    {
+      "name": "handle_rear",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          3.0,
+          180.0,
+          125.0
+        ],
+        [
+          171.0,
+          200.0,
+          215.0
+        ]
+      ]
+    }
+  ],
+  "assembly_solids": 6,
+  "load_tested": false
+}

@@ -1,0 +1,160 @@
+{
+  "source": "modified/merged_lid_filled/merged_lid.step",
+  "roof_bounds": [
+    2.9999999,
+    -53.617966394285894,
+    124.9999999,
+    171.0000001,
+    253.61796639428587,
+    125.0000001
+  ],
+  "roof_center_xy": [
+    87.0,
+    99.99999999999999
+  ],
+  "alignment": "Hole A centered on the 174 x 200 mm central lid panel; pattern rotated 90 degrees CCW viewed from +Z",
+  "pattern_translation_xy": [
+    17.5,
+    10.499999999999986
+  ],
+  "rotation_degrees_ccw_about_A": 90,
+  "rotation_matrix_xy": [
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "holes": [
+    {
+      "hole": "A",
+      "x": 87.0,
+      "y": 99.99999999999999,
+      "through_diameter": 6.25,
+      "counterbore_diameter": null,
+      "counterbore_depth": null,
+      "source_xy": [
+        69.5,
+        89.5
+      ],
+      "offset_from_lid_center": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "hole": "B",
+      "x": 107.0,
+      "y": 89.99999999999999,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "source_xy": [
+        59.5,
+        69.5
+      ],
+      "offset_from_lid_center": [
+        20.0,
+        -10.0
+      ]
+    },
+    {
+      "hole": "C",
+      "x": 107.0,
+      "y": 109.99999999999999,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "source_xy": [
+        79.5,
+        69.5
+      ],
+      "offset_from_lid_center": [
+        20.0,
+        10.0
+      ]
+    },
+    {
+      "hole": "D",
+      "x": 127.0,
+      "y": 89.99999999999999,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "source_xy": [
+        59.5,
+        49.5
+      ],
+      "offset_from_lid_center": [
+        40.0,
+        -10.0
+      ]
+    },
+    {
+      "hole": "E",
+      "x": 127.0,
+      "y": 109.99999999999999,
+      "through_diameter": 2,
+      "counterbore_diameter": 4,
+      "counterbore_depth": 2,
+      "source_xy": [
+        79.5,
+        49.5
+      ],
+      "offset_from_lid_center": [
+        40.0,
+        10.0
+      ]
+    },
+    {
+      "hole": "F",
+      "x": 87.0,
+      "y": 55.499999999999986,
+      "through_diameter": 4,
+      "counterbore_diameter": null,
+      "counterbore_depth": null,
+      "source_xy": [
+        25.0,
+        89.5
+      ],
+      "offset_from_lid_center": [
+        0.0,
+        -44.5
+      ]
+    },
+    {
+      "hole": "G",
+      "x": 87.0,
+      "y": 144.5,
+      "through_diameter": 4,
+      "counterbore_diameter": null,
+      "counterbore_depth": null,
+      "source_xy": [
+        114.0,
+        89.5
+      ],
+      "offset_from_lid_center": [
+        0.0,
+        44.500000000000014
+      ]
+    }
+  ],
+  "roof_thickness_mm": 5,
+  "counterbore_depth_mm": 2,
+  "material_below_counterbore_mm": 3,
+  "existing_round_holes_preserved": 7,
+  "new_holes": 7,
+  "nominal_removed_volume_without_seam_relief_mm3": 417.29186169010677,
+  "existing_underside_seam_relief_preserved": true,
+  "verified_removed_volume_mm3": 414.1938092397638,
+  "cad_valid": true,
+  "step_roundtrip_valid": true,
+  "original_bounds_preserved": true,
+  "stl_watertight": true,
+  "stl_body_count": 1,
+  "degenerate_faces_removed": 1,
+  "physical_fit_tested": false
+}

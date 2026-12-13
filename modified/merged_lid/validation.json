@@ -1,0 +1,28 @@
+{
+  "source": "step/base_lids_handle.step",
+  "operation": "Boolean union",
+  "original_assembly_positions_preserved": true,
+  "added_bridges": false,
+  "input_solid_count": 2,
+  "output_solid_count": 1,
+  "cad_valid": true,
+  "step_roundtrip_valid": true,
+  "bounds_mm": [
+    -1.0000001421085471e-07,
+    -56.617966294289175,
+    6.312408783588688,
+    174.0000001001445,
+    256.6179662942892,
+    125.00000010000002
+  ],
+  "left_volume_mm3": 373693.75844804104,
+  "right_volume_mm3": 341299.1239606872,
+  "merged_volume_mm3": 714999.6527180678,
+  "step_roundtrip_volume_mm3": 715011.8139170292,
+  "step_roundtrip_max_vertex_error_mm": 1.4739951738380916e-11,
+  "stl_watertight": true,
+  "stl_winding_consistent": true,
+  "stl_body_count": 1,
+  "stl_triangles": 67562,
+  "zero_area_faces_removed": 1
+}

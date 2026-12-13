@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flat middle plate</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f4;color:#172d3b;font:14px system-ui,sans-serif}main{display:grid;grid-template-columns:290px 1fr;height:100vh}aside{padding:24px;background:#fff;overflow:auto;border-right:1px solid #d7dfe4}h1{font-size:22px;margin:0 0 8px}p{color:#526776;line-height:1.5}button,select{font:inherit;padding:9px 12px;border:1px solid #b6c5cf;border-radius:7px;background:#fff;color:inherit;cursor:pointer}button:hover{background:#edf3f7}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #287cbd;outline-offset:2px}.part{padding:16px 0;border-bottom:1px solid #e1e7eb}.part label{display:flex;gap:10px;align-items:center;font-weight:600}.part small{display:block;margin:8px 0;color:#526776}.part button{padding:5px 10px}.swatch{width:11px;height:11px;border-radius:50%;display:inline-block}.tools{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}#stage{position:relative;min-width:0;min-height:0}canvas{display:block;width:100%;height:100%;touch-action:none}#caption{position:absolute;bottom:18px;left:20px;right:20px;pointer-events:none;color:#405564}#status{font-size:13px}select{width:100%;margin-top:8px}a{color:#176a9a}@media(max-width:650px){main{grid-template-columns:1fr;grid-template-rows:auto 65vh;height:auto}aside{padding:16px}.part{display:inline-block;width:50%;vertical-align:top;padding-right:8px}}
+fieldset{border:1px solid #d7dfe4;margin:14px 0;padding:10px}.offsets{display:flex;gap:6px}.offsets label{width:33%}.offsets input{width:100%;padding:7px 3px;margin-top:5px}.part button{margin-right:6px}#reset-part{width:100%}#caption{background:#ffffffdd;padding:10px;border-radius:7px}aside>label{display:block;margin-top:14px}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body data-models="./flat-middle.parts.json" data-assembly-all="true" data-draggable="true"><main>
+<aside><h1>Flat middle lid</h1><p>5 mm plate · All 23 hole locations retained</p>
+<label for="layout">Layout</label><select id="layout"><option value="source">Assembled</option><option value="exploded" selected>Exploded assembly</option><option value="separated">Separate print parts</option></select>
+<div class="tools"><button id="assembly">Reset assembly</button><button id="all">Show all</button><button id="fit">Fit view</button></div>
+<label for="interaction">Mouse mode</label><select id="interaction"><option value="move">Drag parts</option><option value="orbit">Rotate view</option></select>
+<label for="drag-plane">Movement plane</label><select id="drag-plane"><option value="screen">Screen plane (free drag)</option><option value="xy">XY — sideways</option><option value="xz">XZ — sideways / vertical</option><option value="yz">YZ — lengthwise / vertical</option></select>
+<p id="selected-part" aria-live="polite">Select a part</p>
+<fieldset><legend>Offset from fitted position (mm)</legend><div class="offsets"><label>X<input id="offset-x" type="number" step="1"></label><label>Y<input id="offset-y" type="number" step="1"></label><label>Z<input id="offset-z" type="number" step="1"></label></div></fieldset>
+<button id="reset-part">Reset selected part</button>
+<p>Drag a part to move it. Drag empty space to rotate. Scroll to zoom; right-drag to pan. For a vertical lift, select a part and increase its Z offset.</p>
+<div id="parts"></div><p id="status" role="status">Loading STEP-derived geometry…</p>
+
+<p>Inspect either end lid to see its ten ventilation slots. The middle lid has a flat underside: its two ribs and remaining block are removed. The previously transferred side sections stay in the base. Reset assembly restores the fitted positions. Dragging changes the view only. Thermal performance and carrying strength are untested.</p>
+</aside><section id="stage" aria-label="Interactive 3D enclosure viewer"><div id="caption">Assembled</div></section>
+</main><script type="module" src="./viewer.js?v=flat-middle-1"></script></body></html>

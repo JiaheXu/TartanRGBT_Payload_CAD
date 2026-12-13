@@ -1,0 +1,45 @@
+{
+  "variant": "raised grip +50 mm",
+  "raise_mm": 50,
+  "handle_total_height_mm": 90,
+  "lid_top_z": 125,
+  "handle_top_z": 215,
+  "sensor_top_z": 197.7,
+  "sensor_raised": false,
+  "mounting_footprints_changed": false,
+  "lid_base_changed": false,
+  "handle_bolts": "M5 x 75, preserving the prior 25 mm bolt protrusion after adding 50 mm to the feet",
+  "new_parts": [
+    {
+      "part": "handle_front",
+      "valid_solid": true,
+      "watertight": true,
+      "body_overlap_mm3": 0,
+      "body_minimum_distance_mm": 29.66025103887373,
+      "grip_span_x": [
+        33,
+        141
+      ],
+      "grip_underside_z": 203.0,
+      "minimum_grip_above_optical_keepout_mm": 9.672862306048472,
+      "uprights_still_obstruct": true
+    },
+    {
+      "part": "handle_rear",
+      "valid_solid": true,
+      "watertight": true,
+      "body_overlap_mm3": 0,
+      "body_minimum_distance_mm": 29.660251038873724,
+      "grip_span_x": [
+        33,
+        141
+      ],
+      "grip_underside_z": 203.0,
+      "minimum_grip_above_optical_keepout_mm": 9.672861444533027,
+      "uprights_still_obstruct": true
+    }
+  ],
+  "load_tested": false,
+  "hand_clearance_verified": false,
+  "scan_obstruction_eliminated": false
+}

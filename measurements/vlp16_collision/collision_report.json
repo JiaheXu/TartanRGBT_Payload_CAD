@@ -1,0 +1,249 @@
+{
+  "sensor": "Velodyne VLP-16, standard/Puck envelope",
+  "configuration": "Direct mounting on middle lid; axis through A; no added spacer",
+  "source_manual": "vlp16_manual_clearpath.pdf, figures C-2/C-4, printed pages 104/106",
+  "manufacturer_manual_url": "https://docs.clearpathrobotics.com/assets/files/clearpath_robotics_023729-TDS2-2c7454cf9f317be53ce1938dca7ddcf4.pdf",
+  "envelope": {
+    "diameter_mm": 103.3,
+    "height_mm": 72.7,
+    "axis_xy": [
+      87.0,
+      100.0
+    ],
+    "bottom_z": 125.0,
+    "top_z": 197.7,
+    "cable_included": false
+  },
+  "physical_body_checks": [
+    {
+      "part": "front_handle",
+      "envelope_overlap_mm3": 0,
+      "minimum_distance_mm": 28.35,
+      "closest_sensor_point": [
+        86.99999999999999,
+        48.35,
+        161.0
+      ],
+      "closest_part_point": [
+        87.0,
+        20.0,
+        161.0
+      ]
+    },
+    {
+      "part": "rear_handle",
+      "envelope_overlap_mm3": 0,
+      "minimum_distance_mm": 28.349999999999994,
+      "closest_sensor_point": [
+        87.0,
+        151.65,
+        157.0
+      ],
+      "closest_part_point": [
+        87.0,
+        180.0,
+        157.0
+      ]
+    },
+    {
+      "part": "middle_panel",
+      "envelope_overlap_mm3": 0,
+      "minimum_distance_mm": 0.0,
+      "closest_sensor_point": [
+        138.65,
+        99.99999999999999,
+        125.0
+      ],
+      "closest_part_point": [
+        138.65,
+        99.99999999999999,
+        125.0
+      ]
+    },
+    {
+      "part": "front_end",
+      "envelope_overlap_mm3": 0,
+      "minimum_distance_mm": 5.0,
+      "closest_sensor_point": [
+        108.41780801109205,
+        52.99999999999999,
+        125.0
+      ],
+      "closest_part_point": [
+        108.41780801109208,
+        53.0,
+        120.0
+      ]
+    },
+    {
+      "part": "rear_end",
+      "envelope_overlap_mm3": 0,
+      "minimum_distance_mm": 5.0,
+      "closest_sensor_point": [
+        108.41780801109208,
+        147.0,
+        125.0
+      ],
+      "closest_part_point": [
+        108.41780801109208,
+        147.0,
+        120.0
+      ]
+    },
+    {
+      "part": "main_base",
+      "envelope_overlap_mm3": 0,
+      "minimum_distance_mm": 24.56995820934506,
+      "closest_sensor_point": [
+        37.721650303807486,
+        84.52851813109801,
+        125.0
+      ],
+      "closest_part_point": [
+        14.77041139362948,
+        77.3227233174155,
+        120.0
+      ]
+    }
+  ],
+  "optical_keepout": {
+    "radius_mm": 51.65,
+    "lower_edge_above_base_mm": 22.5,
+    "window_height_mm": 30.6,
+    "half_angle_degrees": 14.5,
+    "handle_checks": [
+      {
+        "part": "handle_front",
+        "vertices_inside_optical_keepout": 1416,
+        "minimum_raise_to_put_entire_handle_below_keepout_mm": 34.967308264761556,
+        "limiting_point": [
+          15.871071815490723,
+          3.4307405948638916,
+          164.80702209472656
+        ],
+        "keepout_clearance_with_40mm_raise_mm": 5.032691735238444
+      },
+      {
+        "part": "handle_rear",
+        "vertices_inside_optical_keepout": 1416,
+        "minimum_raise_to_put_entire_handle_below_keepout_mm": 34.967308314407404,
+        "limiting_point": [
+          15.871071815490723,
+          196.5692596435547,
+          164.80702209472656
+        ],
+        "keepout_clearance_with_40mm_raise_mm": 5.032691685592596
+      }
+    ],
+    "suggested_raise_mm": 40,
+    "scope": "Empty-hand enclosure only; excludes fingers, cables, IMU, actual adapter and nearby objects"
+  },
+  "mount_interface": {
+    "center_plate_hole_diameter_mm": 6.25,
+    "quarter_inch_nominal_major_diameter_mm": 6.35,
+    "nominal_diameter_shortfall_mm": 0.09999999999999964,
+    "sensor_pin_spacing_mm": 88.9,
+    "plate_pin_spacing_mm": 89.00000000000001,
+    "spacing_difference_mm": 0.10000000000000853,
+    "offset_each_pin_mm": 0.05000000000000426,
+    "pin_nominal_diameter_mm": 3.96875,
+    "plate_pin_hole_diameter_mm": 4.0,
+    "sensor_thread_depth_mm": 7.1,
+    "sensor_pin_depth_mm": 5.5,
+    "note": "Outer features are locating-pin holes, not threaded mounting bolts. Fit depends on real pin/hole tolerances. Center hole is smaller than nominal 1/4-20 screw diameter."
+  },
+  "imu_hole_footprint_checks": [
+    {
+      "hole": "B",
+      "distance_to_sensor_axis_mm": 22.3606797749979,
+      "inside_housing_footprint": true,
+      "distance_inside_footprint_edge_mm": 29.289320225002097
+    },
+    {
+      "hole": "C",
+      "distance_to_sensor_axis_mm": 22.36067977499789,
+      "inside_housing_footprint": true,
+      "distance_inside_footprint_edge_mm": 29.289320225002108
+    },
+    {
+      "hole": "D",
+      "distance_to_sensor_axis_mm": 41.23105625617661,
+      "inside_housing_footprint": true,
+      "distance_inside_footprint_edge_mm": 10.418943743823391
+    },
+    {
+      "hole": "E",
+      "distance_to_sensor_axis_mm": 41.2310562561766,
+      "inside_housing_footprint": true,
+      "distance_inside_footprint_edge_mm": 10.418943743823398
+    }
+  ],
+  "joint_access_checks": [
+    {
+      "xy": [
+        32,
+        46.5
+      ],
+      "radial_clearance_between_head_recess_and_sensor_footprint_mm": 20.87841716078861
+    },
+    {
+      "xy": [
+        67,
+        46.5
+      ],
+      "radial_clearance_between_head_recess_and_sensor_footprint_mm": 1.2661098115058946
+    },
+    {
+      "xy": [
+        107,
+        46.5
+      ],
+      "radial_clearance_between_head_recess_and_sensor_footprint_mm": 1.2661098115058946
+    },
+    {
+      "xy": [
+        142,
+        46.5
+      ],
+      "radial_clearance_between_head_recess_and_sensor_footprint_mm": 20.87841716078861
+    },
+    {
+      "xy": [
+        32,
+        153.5
+      ],
+      "radial_clearance_between_head_recess_and_sensor_footprint_mm": 20.87841716078861
+    },
+    {
+      "xy": [
+        67,
+        153.5
+      ],
+      "radial_clearance_between_head_recess_and_sensor_footprint_mm": 1.2661098115058946
+    },
+    {
+      "xy": [
+        107,
+        153.5
+      ],
+      "radial_clearance_between_head_recess_and_sensor_footprint_mm": 1.2661098115058946
+    },
+    {
+      "xy": [
+        142,
+        153.5
+      ],
+      "radial_clearance_between_head_recess_and_sensor_footprint_mm": 20.87841716078861
+    }
+  ],
+  "sensor_footprint_clearance_to_split_edges_mm": 8.149999999999999,
+  "cable_bend_radius_verified": false,
+  "imu_body_geometry_checked": false,
+  "models_modified": false,
+  "limitations": [
+    "Conservative cylindrical housing envelope, not a detailed manufacturer CAD model.",
+    "Flat underside contact is intentional. Bottom recesses are not modeled.",
+    "Optical test uses the manufacturer keep-out zone, not a calibrated per-channel beam simulation.",
+    "No cable, connector routing, operator hands, IMU body or hardware threads modeled."
+  ]
+}

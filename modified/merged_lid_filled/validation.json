@@ -1,0 +1,21 @@
+{
+  "source": "modified/merged_lid/merged_lid.step",
+  "filled_top_slots": 40,
+  "fill_z_range_mm": [
+    120,
+    125
+  ],
+  "original_round_top_holes_preserved": 7,
+  "remaining_non_circular_top_openings": 0,
+  "solid_count": 1,
+  "cad_valid": true,
+  "step_roundtrip_valid": true,
+  "original_bounds_preserved": true,
+  "fill_depth_samples_passed": true,
+  "stl_watertight": true,
+  "stl_winding_consistent": true,
+  "stl_body_count": 1,
+  "zero_area_triangles_removed": 1,
+  "thermal_performance_tested": false,
+  "round_top_hole_signatures_match": true
+}

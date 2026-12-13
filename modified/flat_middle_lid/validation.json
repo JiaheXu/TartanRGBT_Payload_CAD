@@ -1,0 +1,171 @@
+{
+  "revision": "flat middle plate with existing holes",
+  "source": "modified/vented_ends_clean_middle",
+  "removed_underside_features": 3,
+  "removed_feature_bounds_mm": [
+    [
+      4.999999899998835,
+      84.98270100646802,
+      111.0,
+      28.517298993532563,
+      127.29108652619,
+      120.00000010000029
+    ],
+    [
+      17.0,
+      68.0,
+      114.0,
+      157.0,
+      72.0,
+      120.0
+    ],
+    [
+      17.0,
+      128.0,
+      114.0,
+      157.0,
+      132.0,
+      120.0
+    ]
+  ],
+  "underside_seam_relief_filled": true,
+  "plate_dimensions_mm": [
+    174,
+    119.6,
+    5
+  ],
+  "plate_z_mm": [
+    120,
+    125
+  ],
+  "hole_centers_xy_mm": [
+    [
+      87.0,
+      99.99999999999999
+    ],
+    [
+      107.0,
+      89.99999999999999
+    ],
+    [
+      107.0,
+      109.99999999999999
+    ],
+    [
+      127.0,
+      89.99999999999999
+    ],
+    [
+      127.0,
+      109.99999999999999
+    ],
+    [
+      87.0,
+      55.499999999999986
+    ],
+    [
+      87.0,
+      144.5
+    ],
+    [
+      15.5,
+      100
+    ],
+    [
+      15.5,
+      120
+    ],
+    [
+      158.5,
+      100
+    ],
+    [
+      158.5,
+      120
+    ],
+    [
+      10,
+      75.825
+    ],
+    [
+      10,
+      140
+    ],
+    [
+      164,
+      75.825
+    ],
+    [
+      164,
+      140
+    ],
+    [
+      32,
+      46.5
+    ],
+    [
+      32,
+      153.5
+    ],
+    [
+      67,
+      46.5
+    ],
+    [
+      67,
+      153.5
+    ],
+    [
+      107,
+      46.5
+    ],
+    [
+      107,
+      153.5
+    ],
+    [
+      142,
+      46.5
+    ],
+    [
+      142,
+      153.5
+    ]
+  ],
+  "hole_count": 23,
+  "upper_geometry_unchanged_above_z_mm": 121.11,
+  "other_five_parts_unchanged": true,
+  "checks": {
+    "main_base_overlap_mm3": 0,
+    "front_handle_end_overlap_mm3": 0,
+    "rear_handle_end_overlap_mm3": 0,
+    "handle_front_overlap_mm3": 0,
+    "handle_rear_overlap_mm3": 0
+  },
+  "removal_samples_mm": [
+    0.5,
+    5,
+    20,
+    65
+  ],
+  "export": {
+    "name": "middle_sensor_panel",
+    "valid_step_solid": true,
+    "step_roundtrip_valid": true,
+    "watertight": true,
+    "bounds_mm": [
+      [
+        0.0,
+        40.20000076293945,
+        120.0
+      ],
+      [
+        174.0,
+        159.8000030517578,
+        125.0
+      ]
+    ]
+  },
+  "assembly_solids": 6,
+  "load_tested": false
+}

@@ -1,0 +1,40 @@
+{
+  "method": "0.1 degree azimuth sampling of actual handle cross-sections at Z=162.7 mm, the mechanical optical-center height. Geometric horizontal-line test, not a calibrated 16-channel scan simulation.",
+  "z": 162.7,
+  "results": {
+    "original": {
+      "blocked_azimuth_degrees": 171.0,
+      "intervals_degrees_from_positive_x": [
+        [
+          47.3,
+          132.8
+        ],
+        [
+          227.3,
+          312.8
+        ]
+      ]
+    },
+    "raised": {
+      "blocked_azimuth_degrees": 48.8,
+      "intervals_degrees_from_positive_x": [
+        [
+          44.5,
+          56.7
+        ],
+        [
+          123.4,
+          135.6
+        ],
+        [
+          224.5,
+          236.7
+        ],
+        [
+          303.4,
+          315.6
+        ]
+      ]
+    }
+  }
+}

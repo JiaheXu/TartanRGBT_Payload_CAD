@@ -1,0 +1,61 @@
+{
+  "source": "step/base_lids_handle.step",
+  "shift_mm": [
+    -20,
+    0,
+    0
+  ],
+  "original_centers_xy_mm": [
+    [
+      36.5,
+      34.0
+    ],
+    [
+      36.5,
+      166.0
+    ],
+    [
+      131.5,
+      34.0
+    ],
+    [
+      131.5,
+      166.0
+    ]
+  ],
+  "new_centers_xy_mm": [
+    [
+      16.5,
+      34.0
+    ],
+    [
+      16.5,
+      166.0
+    ],
+    [
+      111.5,
+      34.0
+    ],
+    [
+      111.5,
+      166.0
+    ]
+  ],
+  "bore_diameter_mm": 6.7,
+  "blind_depth_mm": 6,
+  "entrance_chamfer_mm": 0.5,
+  "entrance_diameter_mm": 7.7,
+  "remaining_floor_mm": 1,
+  "removed_volume_mm3": 857.2044994829973,
+  "whole_solid_volume_difference_mm3": 857.1658612606698,
+  "expected_removed_volume_mm3": 857.204499482999,
+  "source_roundtrip_volume_drift_mm3": 5.485058059624862,
+  "revised_roundtrip_volume_drift_mm3": 5.495031703088898,
+  "valid_solid": true,
+  "solid_count": 1,
+  "step_roundtrip_valid": true,
+  "original_and_new_hole_floor_checks_passed": true,
+  "stl_watertight": true,
+  "stl_winding_consistent": true,
+  "stl_body_count": 1
+}

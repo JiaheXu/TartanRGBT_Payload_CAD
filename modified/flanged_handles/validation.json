@@ -1,0 +1,133 @@
+{
+  "revision": "flanged bridge handles with exposed mounting holes",
+  "source": "modified/symmetric_mounts_short_bolts",
+  "mounting_holes_xy_mm": [
+    [
+      15.5,
+      10
+    ],
+    [
+      158.5,
+      10
+    ],
+    [
+      15.5,
+      190
+    ],
+    [
+      158.5,
+      190
+    ]
+  ],
+  "mounting_hole_diameter_mm": 5.5,
+  "hole_positions_unchanged": true,
+  "overall_height_mm": 90,
+  "foot_thickness_mm": 8,
+  "upright_x_ranges_mm": [
+    [
+      29,
+      41
+    ],
+    [
+      133,
+      145
+    ]
+  ],
+  "upright_depth_mm": 18,
+  "front_frame_y_mm": [
+    -14,
+    4
+  ],
+  "rear_frame_y_mm": [
+    196,
+    214
+  ],
+  "frame_shift_outward_mm": 15,
+  "clear_grip_width_mm": 92,
+  "grip_z_mm": [
+    203,
+    215
+  ],
+  "grip_outer_corner_radius_mm": 5,
+  "grip_edge_radius_mm": 2,
+  "vertical_driver_access_diameter_mm": 12,
+  "screw_direction": "downward through exposed feet and end lids",
+  "screw_lengths_mm": [
+    20,
+    25
+  ],
+  "hardware_for_two_handles": {
+    "M5_screws": 4,
+    "M5_plain_hex_nuts": 4,
+    "top_washers": 4
+  },
+  "top_washer_thickness_mm": 1,
+  "maximum_top_washer_diameter_mm": 10,
+  "bottom_washer": false,
+  "nominal_nut_height_mm": 4,
+  "nominal_screw_tip_protrusion_below_nut_mm": {
+    "M5x20": 2,
+    "M5x25": 7
+  },
+  "old_side_loading_nut_pockets_removed": true,
+  "base_and_lids_unchanged": true,
+  "checks": {
+    "handle_front_unsupported_foot_probe_mm3": 0,
+    "handle_front_lidar_body_clearance_mm": 44.92134375739894,
+    "handle_front_conservative_grip_optical_clearance_mm": 5.178801683623135,
+    "handle_rear_unsupported_foot_probe_mm3": 0,
+    "handle_rear_lidar_body_clearance_mm": 44.92134375739893,
+    "handle_rear_conservative_grip_optical_clearance_mm": 5.178801683623135,
+    "handle_front/main_base_overlap_mm3": 0,
+    "handle_front/middle_sensor_panel_overlap_mm3": 0,
+    "handle_front/front_handle_end_overlap_mm3": 0,
+    "handle_front/rear_handle_end_overlap_mm3": 0,
+    "handle_front/handle_rear_overlap_mm3": 0,
+    "handle_rear/main_base_overlap_mm3": 0,
+    "handle_rear/middle_sensor_panel_overlap_mm3": 0,
+    "handle_rear/front_handle_end_overlap_mm3": 0,
+    "handle_rear/rear_handle_end_overlap_mm3": 0,
+    "handle_rear/handle_front_overlap_mm3": 0
+  },
+  "exports": [
+    {
+      "name": "handle_front",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          3.0,
+          -14.0,
+          125.0
+        ],
+        [
+          171.0,
+          20.0,
+          215.0
+        ]
+      ]
+    },
+    {
+      "name": "handle_rear",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          3.0,
+          180.0,
+          125.0
+        ],
+        [
+          171.0,
+          214.0,
+          215.0
+        ]
+      ]
+    }
+  ],
+  "assembly_solids": 6,
+  "load_tested": false,
+  "full_optical_scan_verified": false
+}

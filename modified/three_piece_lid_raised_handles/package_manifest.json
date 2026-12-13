@@ -1,0 +1,100 @@
+{
+  "variant": "50 mm raised grips / 90 mm total handle height",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 3491,
+      "sha256": "17dc33900f488ac64f7d2c7c2e5470d48ed729ea3cee2fcb5ccbcc18dbc0d49b"
+    },
+    {
+      "file": "assembled_preview.png",
+      "bytes": 99852,
+      "sha256": "825d05af0c37c89d820aaf96079037ae1ab2e43f97c9564d2c7a9d4716c26d17"
+    },
+    {
+      "file": "assembly.step",
+      "bytes": 47773828,
+      "sha256": "5000229daf8631e977377dcaa2d31f983cbd57f7827fa29c8d2a610458b99ac0"
+    },
+    {
+      "file": "design_comparison.png",
+      "bytes": 439634,
+      "sha256": "1efe5b37e4092338e1806d76ddffef89c4b56a1f3833bd5f49a58fb832e301a4"
+    },
+    {
+      "file": "design_comparison.svg",
+      "bytes": 226703,
+      "sha256": "08678eaa7be18c0a72713fcb5d792ed26fa5652442d4f42a4d3d9f82aa110d5d"
+    },
+    {
+      "file": "front_handle_end.step",
+      "bytes": 21364235,
+      "sha256": "268268c62c0213561351d29700085ed0b3a235b897e59677c7b5f6db9d9571b2"
+    },
+    {
+      "file": "front_handle_end.stl",
+      "bytes": 1163184,
+      "sha256": "606fac2f55e24c8d512a7ec054d383107402224f4cc04d9b5d13337d56d0f7b4"
+    },
+    {
+      "file": "handle_front.step",
+      "bytes": 214077,
+      "sha256": "f837d64a931ed11dc301dbdd28275b446f7e6043cd42b824137ab7bb57e345d2"
+    },
+    {
+      "file": "handle_front.stl",
+      "bytes": 324084,
+      "sha256": "f414ff21de97eb2bf1d7cf3ff5e6a6d06d7b44a6d6d9b26510ecbcc2b9b5360e"
+    },
+    {
+      "file": "handle_rear.step",
+      "bytes": 214144,
+      "sha256": "e43e12daf35a6b03670f07b8944ac2bc8db70279e9e0b62512afadd992790c0b"
+    },
+    {
+      "file": "handle_rear.stl",
+      "bytes": 324084,
+      "sha256": "01abc5f852a23d46b8baeda5264ee2cd21913501ffba9f2a151a8aa642202a99"
+    },
+    {
+      "file": "horizontal_occlusion.json",
+      "bytes": 793,
+      "sha256": "e7fa02c4498837a3ffc271fb16e5b48914d7091678775cde31316aabf000ad62"
+    },
+    {
+      "file": "main_base.step",
+      "bytes": 2636401,
+      "sha256": "bdeb5be1f9782b666bcc465cec79e05757914a30973c25eb2f90eeab60b7158f"
+    },
+    {
+      "file": "main_base.stl",
+      "bytes": 2927084,
+      "sha256": "cc90bbf24b5472e2ed6e7d2761b75e1b9f4d2ed6bee0cb70ea7e2d1bab0cf3b9"
+    },
+    {
+      "file": "middle_sensor_panel.step",
+      "bytes": 1235804,
+      "sha256": "a621aa05158ef312b02a47679b42329dfe6feba6fe658ed6119632f4b0f3d968"
+    },
+    {
+      "file": "middle_sensor_panel.stl",
+      "bytes": 667684,
+      "sha256": "3ac59f51bbe9ac9345490f355985497a97c70a6e3791dd0cd958272840b5adc4"
+    },
+    {
+      "file": "rear_handle_end.step",
+      "bytes": 21554869,
+      "sha256": "f93266e443f34c3cbc7d45f1a8b624c87d595ea1754dcdf72b5add1ce4d1af40"
+    },
+    {
+      "file": "rear_handle_end.stl",
+      "bytes": 1258884,
+      "sha256": "4ca513d5f7dcd6d0d593c5590deabf79d6339dec9542511ac19079fdda5bcffd"
+    },
+    {
+      "file": "validation.json",
+      "bytes": 1218,
+      "sha256": "715f20e937685a602458b7464e1689a2b40e0b4476e1e2bf3645b7f113de9a13"
+    }
+  ]
+}

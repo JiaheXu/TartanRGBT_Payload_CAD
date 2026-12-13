@@ -1,0 +1,324 @@
+{
+  "revision": "vented handle ends and clean middle lid",
+  "source": "modified/three_piece_lid_extra_bosses",
+  "transferred_side_sections": [
+    {
+      "bounds_mm": [
+        161.9999999,
+        40.19999999999999,
+        66.31240878358786,
+        174.00000000000003,
+        65.575,
+        120.0
+      ],
+      "volume_mm3": 6415.81419117296
+    },
+    {
+      "bounds_mm": [
+        145.48270100646002,
+        84.982701106468,
+        79.9999999,
+        174.0000001,
+        129.75,
+        120.00000010000001
+      ],
+      "volume_mm3": 15922.064990563078
+    },
+    {
+      "bounds_mm": [
+        168.0,
+        150.25,
+        80.0,
+        174.00000000000003,
+        159.8,
+        120.0
+      ],
+      "volume_mm3": 1907.274447539548
+    }
+  ],
+  "transferred_sections_count": 3,
+  "middle_underside_ribs_retained": 2,
+  "designated_top_base_mounts_xy_mm": [
+    [
+      10,
+      75.825
+    ],
+    [
+      10,
+      140
+    ],
+    [
+      164,
+      75.825
+    ],
+    [
+      164,
+      140
+    ]
+  ],
+  "old_side_fastener_now_internal_to_base": true,
+  "old_right_roof_receiving_pockets_now_in_base": true,
+  "vent_source": "Original chamfered slot, rotated 35 degrees to lie along X",
+  "vent_count_total": 20,
+  "vent_count_per_end": 10,
+  "vent_entrance_size_mm": [
+    17,
+    5
+  ],
+  "vent_throat_size_mm": [
+    16,
+    4
+  ],
+  "vent_centerline_length_mm": 12,
+  "vent_throat_area_each_mm2": 60.566370614343306,
+  "total_vent_throat_area_mm2": 1211.327412286866,
+  "vent_centers": [
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        42,
+        12
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        65,
+        12
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        88,
+        12
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        111,
+        12
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        134,
+        12
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        42,
+        26
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        65,
+        26
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        88,
+        26
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        111,
+        26
+      ]
+    },
+    {
+      "part": "front_handle_end",
+      "center_xy_mm": [
+        134,
+        26
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        42,
+        174
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        65,
+        174
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        88,
+        174
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        111,
+        174
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        134,
+        174
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        42,
+        188
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        65,
+        188
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        88,
+        188
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        111,
+        188
+      ]
+    },
+    {
+      "part": "rear_handle_end",
+      "center_xy_mm": [
+        134,
+        188
+      ]
+    }
+  ],
+  "checks": {
+    "front_handle_end_handle_clearance_mm": 8.500000058191745,
+    "rear_handle_end_handle_clearance_mm": 8.500000058191745,
+    "main_base/middle_sensor_panel_overlap_mm3": 0,
+    "main_base/front_handle_end_overlap_mm3": 0,
+    "main_base/rear_handle_end_overlap_mm3": 0,
+    "main_base/handle_front_overlap_mm3": 0,
+    "main_base/handle_rear_overlap_mm3": 0,
+    "middle_sensor_panel/front_handle_end_overlap_mm3": 0,
+    "middle_sensor_panel/rear_handle_end_overlap_mm3": 0,
+    "middle_sensor_panel/handle_front_overlap_mm3": 0,
+    "middle_sensor_panel/handle_rear_overlap_mm3": 0,
+    "front_handle_end/rear_handle_end_overlap_mm3": 0,
+    "front_handle_end/handle_front_overlap_mm3": 0,
+    "front_handle_end/handle_rear_overlap_mm3": 0,
+    "rear_handle_end/handle_front_overlap_mm3": 0,
+    "rear_handle_end/handle_rear_overlap_mm3": 0,
+    "handle_front/handle_rear_overlap_mm3": 0,
+    "middle_removal_samples_mm": [
+      0.5,
+      2,
+      5,
+      10,
+      20,
+      40,
+      65
+    ]
+  },
+  "exports": [
+    {
+      "name": "main_base",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -1.232595164407831e-31,
+          -2.8421709430404007e-13,
+          -7.0
+        ],
+        [
+          174.0,
+          200.0,
+          120.00000762939453
+        ]
+      ]
+    },
+    {
+      "name": "middle_sensor_panel",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          0.0,
+          40.20000076293945,
+          111.0
+        ],
+        [
+          174.0,
+          159.8000030517578,
+          125.0
+        ]
+      ]
+    },
+    {
+      "name": "front_handle_end",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          0.0,
+          -56.61796569824219,
+          6.312408924102783
+        ],
+        [
+          174.0,
+          53.0,
+          125.0
+        ]
+      ]
+    },
+    {
+      "name": "rear_handle_end",
+      "valid_step_solid": true,
+      "step_roundtrip_valid": true,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          0.0,
+          147.0,
+          10.199999809265137
+        ],
+        [
+          174.0,
+          256.61798095703125,
+          125.0
+        ]
+      ]
+    }
+  ],
+  "assembly_solids": 6,
+  "thermal_performance_tested": false,
+  "load_tested": false,
+  "electronics_clearance_verified": false,
+  "receiver_hardware_specified": false
+}

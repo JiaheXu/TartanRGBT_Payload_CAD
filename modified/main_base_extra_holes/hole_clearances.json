@@ -1,0 +1,69 @@
+{
+  "reference": "Flat floor perimeter at Z=0; start of the 1 mm wall-floor fillet",
+  "floor_bounds_xy_mm": [
+    6.0,
+    6.0,
+    168.0,
+    194.0
+  ],
+  "entrance_radius_mm": 3.85,
+  "bore_radius_mm": 3.35,
+  "holes": [
+    {
+      "label": "A",
+      "center_xy_mm": [
+        16.5,
+        166
+      ],
+      "nearest_x_side": "left",
+      "nearest_y_side": "top",
+      "x_center_to_edge_mm": 10.5,
+      "y_center_to_edge_mm": 28.0,
+      "x_chamfer_rim_to_edge_mm": 6.65,
+      "y_chamfer_rim_to_edge_mm": 24.15,
+      "minimum_chamfer_rim_clearance_mm": 6.65
+    },
+    {
+      "label": "B",
+      "center_xy_mm": [
+        111.5,
+        166
+      ],
+      "nearest_x_side": "right",
+      "nearest_y_side": "top",
+      "x_center_to_edge_mm": 56.5,
+      "y_center_to_edge_mm": 28.0,
+      "x_chamfer_rim_to_edge_mm": 52.65,
+      "y_chamfer_rim_to_edge_mm": 24.15,
+      "minimum_chamfer_rim_clearance_mm": 24.15
+    },
+    {
+      "label": "C",
+      "center_xy_mm": [
+        16.5,
+        34
+      ],
+      "nearest_x_side": "left",
+      "nearest_y_side": "bottom",
+      "x_center_to_edge_mm": 10.5,
+      "y_center_to_edge_mm": 28.0,
+      "x_chamfer_rim_to_edge_mm": 6.65,
+      "y_chamfer_rim_to_edge_mm": 24.15,
+      "minimum_chamfer_rim_clearance_mm": 6.65
+    },
+    {
+      "label": "D",
+      "center_xy_mm": [
+        111.5,
+        34
+      ],
+      "nearest_x_side": "right",
+      "nearest_y_side": "bottom",
+      "x_center_to_edge_mm": 56.5,
+      "y_center_to_edge_mm": 28.0,
+      "x_chamfer_rim_to_edge_mm": 52.65,
+      "y_chamfer_rim_to_edge_mm": 24.15,
+      "minimum_chamfer_rim_clearance_mm": 24.15
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+ID,Lid piece,Axis,Fixed perpendicular coordinates (mm),Screw insertion,Receiving pocket in,Clearance diameter,Receiver diameter
+F1,front,Z,"X=10, Y=30",-Z,base,4.5,5.7
+F2,front,Y,"X=12, Z=105",+Y,base,4.5,5.7
+F3,front,Y,"X=45, Z=12",+Y,front,4.5,5.7
+F4,front,Y,"X=139, Z=12",+Y,front,4.5,5.7
+M1,middle,Z,"X=10, Y=75.825",-Z,base,4.5,5.7
+M2,middle,X,"Y=48.5, Z=72",-X,middle,4.5,5.7
+R1,rear,Z,"X=10, Y=170",-Z,base,4.5,5.7
+R2,rear,Y,"X=12, Z=105",-Y,base,4.5,5.7
+R3,rear,X,"Y=180, Z=72",-X,rear,4.5,5.7
+R4,rear,Y,"X=12, Z=58",-Y,rear,4.5,5.7
+R5,rear,Y,"X=162, Z=58",-Y,rear,4.5,5.7
